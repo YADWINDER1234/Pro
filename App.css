@@ -1,0 +1,82 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at top, #ff758c, #ff7eb3);
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  padding: 40px;
+  border-radius: 24px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.sub {
+  opacity: 0.9;
+  margin-bottom: 30px;
+}
+
+.buttons {
+  position: relative;
+  height: 300px;
+}
+
+button {
+  border: none;
+  border-radius: 18px;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+.yes {
+  background: linear-gradient(135deg, #ff4d6d, #ff8fa3);
+  color: white;
+  transition: all 0.4s ease;
+}
+
+.no {
+  position: absolute;
+  background: #333;
+  color: white;
+  padding: 15px 35px;
+}
+
+.love-screen {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+.love-screen h1 {
+  font-size: 3rem;
+}
+
+.love-screen p {
+  font-size: 1.4rem;
+  max-width: 700px;
+  line-height: 1.6;
+}
